@@ -2,6 +2,7 @@
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![Built with MkDocs](https://img.shields.io/badge/Built%20with-MkDocs-blue)](https://www.mkdocs.org/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![Deployed on GitHub Pages](https://img.shields.io/badge/Deployed%20on-GitHub%20Pages-green)](https://pages.github.com/)
 [![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://www.python.org/)
 [![GitHub stars](https://img.shields.io/github/stars/dmccreary/tracking-ai-course?style=social)](https://github.com/dmccreary/tracking-ai-course/stargazers)
@@ -117,7 +118,7 @@ can be reused by other textbooks without copy-paste drift. See
 ## 🔧 Technical Setup
 
 This course website is built using:
-- **MkDocs**: Static site generator
+- **MkDocs**: Static site generator (also builds with **Zensical**, the Rust-based successor to MkDocs from the same team)
 - **Material Theme**: Modern, responsive design
 - **GitHub Pages**: Hosting and deployment
 - **Custom Plugins**: Enhanced functionality
@@ -134,9 +135,11 @@ git submodule update --init docs/sims/shared
 
 # Install dependencies
 pip install mkdocs mkdocs-material
+pip install zensical  # the new, Rust-based successor to MkDocs
 
 # Serve locally
 mkdocs serve
+# or: zensical serve
 ```
 
 > If `docs/sims/shared/` is empty, the shared MicroSims won't load — run the
@@ -233,6 +236,7 @@ This project is built upon the incredible work of many open source projects and 
 ### Core Technologies
 - **[MkDocs](https://www.mkdocs.org/)** - Fast, simple static site generator geared towards building project documentation
 - **[MkDocs Material](https://squidfunk.github.io/mkdocs-material/)** - Material Design theme for MkDocs providing beautiful, responsive documentation
+- **[Zensical](https://zensical.org)** - the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[Python](https://www.python.org/)** - Programming language used for custom plugins and data processing
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting platform for the course website
 
