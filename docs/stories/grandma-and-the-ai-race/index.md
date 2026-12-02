@@ -1,9 +1,11 @@
 ---
 title: Eight Forces in Grandma's Kitchen — Maya Explains the AI Race
 description: A high-school student uses sourdough, gardens, and family recipes to explain to her grandmother why one AI company might pull ahead of all the others — and why it might not.
-image: /stories/grandma-and-the-ai-race/cover.png
+image: stories/grandma-and-the-ai-race/cover.png
 og:image: /stories/grandma-and-the-ai-race/cover.png
 twitter:image: /stories/grandma-and-the-ai-race/cover.png
+social:
+   cards: false
 hide:
    toc
 ---

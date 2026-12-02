@@ -1,7 +1,7 @@
 ---
 title: AI Model Releases by Day of Week
 description: Bar chart showing which days of the week AI labs ship major model releases on, highlighting the weekday-heavy shipping cadence.
-image: /sims/ai-releases-by-day-of-week/ai-releases-by-day-of-week.png
+image: sims/ai-releases-by-day-of-week/ai-releases-by-day-of-week.png
 og:image: /sims/ai-releases-by-day-of-week/ai-releases-by-day-of-week.png
 twitter:image: /sims/ai-releases-by-day-of-week/ai-releases-by-day-of-week.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: AI Release Frequency Per Month
 description: Line chart of new AI models shipped each calendar month since November 2022, showing month-to-month release cadence.
-image: /sims/ai-release-frequency-monthly/ai-release-frequency-monthly.png
+image: sims/ai-release-frequency-monthly/ai-release-frequency-monthly.png
 og:image: /sims/ai-release-frequency-monthly/ai-release-frequency-monthly.png
 twitter:image: /sims/ai-release-frequency-monthly/ai-release-frequency-monthly.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: AI Model Releases by Year
 description: Interactive bar chart of major AI model releases per year, showing the accelerating release pace from 2022 through partial-year 2026.
-image: /sims/ai-releases-by-year/ai-releases-by-year.png
+image: sims/ai-releases-by-year/ai-releases-by-year.png
 og:image: /sims/ai-releases-by-year/ai-releases-by-year.png
 twitter:image: /sims/ai-releases-by-year/ai-releases-by-year.png
 social:

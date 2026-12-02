@@ -1,8 +1,10 @@
 ---
 title: Tracking AI Stories
 description: Stories about the history of AI
-image: /stories/alexnet/01-cover.png
+image: stories/alexnet/01-cover.png
 og:image: /stories/alexnet/01-cover.png
+social:
+    cards: false
 hide:
     toc
 ---

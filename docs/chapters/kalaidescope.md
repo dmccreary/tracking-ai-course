@@ -2,7 +2,7 @@
 
 ![](./kalaidescope.png)
 
-*We are surrounded by [isomorphism](../glossary.md#isomorpism).* - Douglas Hofstadter
+*We are surrounded by [isomorphism](../glossary.md#isomorphism).* - Douglas Hofstadter
 
 ## Core Concept
 

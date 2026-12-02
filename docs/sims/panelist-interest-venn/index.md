@@ -1,7 +1,9 @@
 ---
 title: Panelist Interest Venn Diagram
 description: Interactive four-set Venn diagram of shared interests among the Twin Cities ACM AI panelists (Dan McCreary, Arun Batchu, Rajeev Bukralia, Senthil Kumaran).
-image: /sims/panelist-interest-venn/panelist-interest-venn.png
+image: sims/panelist-interest-venn/panelist-interest-venn.png
+social:
+  cards: false
 quality_score: 0
 ---
 # Panelist Interest Venn Diagram

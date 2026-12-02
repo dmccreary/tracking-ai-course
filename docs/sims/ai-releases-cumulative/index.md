@@ -1,7 +1,7 @@
 ---
 title: Combined Cumulative AI Model Releases
 description: Line chart of the compounding total of major AI model releases across 11 labs, month by month since November 2022.
-image: /sims/ai-releases-cumulative/ai-releases-cumulative.png
+image: sims/ai-releases-cumulative/ai-releases-cumulative.png
 og:image: /sims/ai-releases-cumulative/ai-releases-cumulative.png
 twitter:image: /sims/ai-releases-cumulative/ai-releases-cumulative.png
 social:

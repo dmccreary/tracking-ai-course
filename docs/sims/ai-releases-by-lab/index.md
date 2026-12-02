@@ -1,7 +1,7 @@
 ---
 title: AI Model Releases by Lab
 description: Horizontal bar leaderboard of total major AI model releases per lab since November 2022.
-image: /sims/ai-releases-by-lab/ai-releases-by-lab.png
+image: sims/ai-releases-by-lab/ai-releases-by-lab.png
 og:image: /sims/ai-releases-by-lab/ai-releases-by-lab.png
 twitter:image: /sims/ai-releases-by-lab/ai-releases-by-lab.png
 social:

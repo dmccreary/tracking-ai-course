@@ -36,7 +36,7 @@ skills will be important in an AI dominated future.
 > *Within a generation the problem of creating 'artificial intelligence' will substantially be solved.*<br/>
 > Marvin Minsky (1967)
 
-[Overly Optimistic AI Claims](../../appendices/overly-optimistic-ai-claims)
+[Overly Optimistic AI Claims](../../appendices/overly-optimistic-ai-claims.md)
 
 ## AI Systems Thinking
 
@@ -51,13 +51,13 @@ skills will be important in an AI dominated future.
 <iframe src="../../sims/shared/mmlu-timeline/main.html" height="550px" scrolling="no"
   style="overflow: hidden;"></iframe>
 
-Many AI benchmarks show LLM capabilities approaching human-level skills like the [MMLU benchmark](../../sims/shared/mmlu-timeline/index).
+Many AI benchmarks show LLM capabilities approaching human-level skills like the [MMLU benchmark](../../sims/shared/mmlu-timeline/index.md).
 
 ## Some AI Benchmark Compare LLMs with Each Other in an Arena
 
 <iframe src="https://dmccreary.github.io/tracking-ai-course/sims/shared/lm-arena-timeline/main.html"  height="450px" scrolling="no"></iframe>
 
-[LM Arena Benchmark](../../sims/shared/lm-arena-timeline/index)
+[LM Arena Benchmark](../../sims/shared/lm-arena-timeline/index.md)
 
 ## METR Task Horizons
 
@@ -128,7 +128,7 @@ Instead of building a model of language and try to infer the world through langu
 
 ![World Model](../../img/world-model.png)
 
-[Yann Lecun and World Models](../../stories/yann-lecun/index)
+[Yann Lecun and World Models](../../stories/yann-lecun/index.md)
 
 ## What Does This Mean for My Career?
 

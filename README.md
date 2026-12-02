@@ -162,11 +162,14 @@ cd docs/sims/shared && git checkout main && git pull   # get latest shared sims
 cd ../../..
 git add docs/sims/shared                               # record the new pinned commit
 git commit -m "Update shared MicroSims"
-mkdocs gh-deploy                                        # build + publish
+git push                                                # triggers the Pages deploy workflow
 ```
 
 The course stays pinned to a specific commit of `shared-microsims` until you run
 those steps, so shared-sim changes never land in the published site unexpectedly.
+The site is built and published automatically by a GitHub Actions workflow
+(`.github/workflows/docs.yml`) on every push to `main` — there is no separate
+manual deploy command to run.
 Full maintainer guide: <https://github.com/dmccreary/shared-microsims#readme>.
 
 ## 📊 Course Features

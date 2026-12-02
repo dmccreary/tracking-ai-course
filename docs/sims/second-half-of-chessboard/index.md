@@ -1,9 +1,11 @@
 ---
 title: Second Half of the Chess Board
 description: Interactive chessboard MicroSim showing rice grains doubling on every square, illustrating why exponential growth explodes in the second half of the board.
-image: /sims/second-half-of-chessboard/second-half-of-chessboard.png
+image: sims/second-half-of-chessboard/second-half-of-chessboard.png
 og:image: /sims/second-half-of-chessboard/second-half-of-chessboard.png
 twitter:image: /sims/second-half-of-chessboard/second-half-of-chessboard.png
+social:
+  cards: false
 quality_score: 0
 ---
 

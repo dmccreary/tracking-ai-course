@@ -1,7 +1,7 @@
 ---
 title: AI Model Releases by Lab Over Time
 description: Stacked area chart of quarterly AI model releases broken down by lab, showing the field getting more crowded since November 2022.
-image: /sims/ai-releases-by-lab-over-time/ai-releases-by-lab-over-time.png
+image: sims/ai-releases-by-lab-over-time/ai-releases-by-lab-over-time.png
 og:image: /sims/ai-releases-by-lab-over-time/ai-releases-by-lab-over-time.png
 twitter:image: /sims/ai-releases-by-lab-over-time/ai-releases-by-lab-over-time.png
 social:

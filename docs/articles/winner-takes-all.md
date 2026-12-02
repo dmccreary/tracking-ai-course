@@ -3,6 +3,8 @@ title: Winner Takes All? A Systems View of the AI Race
 description: A causal-loop analysis of whether one AI lab can pull permanently ahead — and what would have to be true for that to happen.
 image: articles/winner-takes-all.png
 og:image: articles/winner-takes-all.png
+social:
+  cards: false
 hide:
   - toc
 ---

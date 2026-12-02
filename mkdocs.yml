@@ -40,10 +40,6 @@ nav:
     - The Kalaidascope Hypothesis: chapters/kalaidescope.md
     - Generative AI Center of Excellence: chapters/genai-coe/index.md
 
-  - Slides:
-    - List of Slides: slides/index.md
-    - Tracking AI Slides: slides/tracking-ai/index.md
-
   - Stories:
     - Intro: stories/index.md
     - AI Winters: stories/ai-winters/index.md
@@ -81,9 +77,9 @@ nav:
     - LM Arena Timeline: sims/shared/lm-arena-timeline/index.md
     - Learning Graph:
       - Introduction: sims/learning-graph/index.md
-      - Concept List: sims/learning-graph/concept-list.md
-      - Quality Metrics: sims/learning-graph/quality-metrics.md
-      - Taxonomy Distribution: sims/learning-graph/taxonomy-distribution.md
+      - Concept List: learning-graph/concept-list.md
+      - Quality Metrics: learning-graph/quality-metrics.md
+      - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
       - MicroSim Quality Report: sims/learning-graph/microsim-quality-report.md
     - MMLU Timeline: sims/shared/mmlu-timeline/index.md
     - Moore's Law: sims/shared/moores-law/index.md
@@ -106,7 +102,7 @@ nav:
   
   - Labs:
     - List of Labs: labs/index.md
-    - Intelligent Textbook Lab: labs/intelligent-textbook/index.md
+    - Intelligent Textbook Lab: labs/intelligent-textbooks.md
 
   - Articles/Blog Posts:
     - List of Articles: articles/index.md
@@ -136,10 +132,15 @@ nav:
 # Dan McCreary's MicroSite Standards from here down
 
 exclude_docs: |
-  sims/shared/eight-ai-forces/image-prompt.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/TODO.md
+  **/TODO.txt
 
 theme:
   name: material
+  custom_dir: overrides
+  variant: classic
   logo: img/logo.png
   favicon: img/favicon.ico
   palette:
@@ -163,7 +164,7 @@ plugins:
   - glightbox
 
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:
   - meta
